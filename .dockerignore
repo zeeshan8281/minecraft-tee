@@ -1,0 +1,11 @@
+node_modules
+dist
+.git
+.github
+.claude
+.env
+.env.*
+*.md
+*.jpg
+*.png
+world/
